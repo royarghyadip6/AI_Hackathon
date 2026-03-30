@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Central Repository" />
+      <option name="url" value="https://repo.maven.apache.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="uiv-central" />
+      <option name="name" value="uiv-mvn-releases" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/uiv-mvn-releases/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-snapshots-kl" />
+      <option name="name" value="comptel-libs-snapshots-local-kl" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/comptel-libs-snapshots-local-kl/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nokia-central" />
+      <option name="name" value="libs-release" />
+      <option name="url" value="https://artifactory-espoo1.ext.net.nokia.com:443/artifactory/libs-release" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nokia-snapshots" />
+      <option name="name" value="libs-snapshot" />
+      <option name="url" value="https://artifactory-espoo1.ext.net.nokia.com:443/artifactory/libs-snapshot" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="csf-central" />
+      <option name="name" value="csf-mvn-delivered" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/csf-mvn-delivered/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-central-cache" />
+      <option name="name" value="comptel-libs-releases-local-cache" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/comptel-libs-releases-local-cache/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="uiv-snapshots" />
+      <option name="name" value="uiv-mvn-snapshots" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/uiv-mvn-snapshots/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-central" />
+      <option name="name" value="comptel-libs-releases-local" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/comptel-libs-releases-local/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-central-kl" />
+      <option name="name" value="comptel-libs-releases-local-kl" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/comptel-libs-releases-local-kl/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="foff-snapshots" />
+      <option name="name" value="foff-mvn-snapshots" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/foff-mvn-snapshots/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="foff-central" />
+      <option name="name" value="foff-mvn-releases" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/foff-mvn-releases/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-cemod-kl" />
+      <option name="name" value="cemod-mvn-pucontrolled" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/cemod-mvn-pucontrolled/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-snapshots" />
+      <option name="name" value="comptel-libs-snapshots-local" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/comptel-libs-snapshots-local/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="comptel-snapshots-cache" />
+      <option name="name" value="comptel-libs-snapshots-local-cache" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/comptel-libs-snapshots-local-cache/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="csf-snapshots" />
+      <option name="name" value="csf-mvn-snapshots" />
+      <option name="url" value="https://repo.cci.nokia.net/artifactory/csf-mvn-snapshots/" />
+    </remote-repository>
+  </component>
+</project>
